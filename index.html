@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apresentação escolar sobre a construção de uma pilha caseira que acende um LED.">
+  <title>Projeto de Química | A pilha que acende o LED</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#" data-go="0">
+        <span class="brand-mark">Q</span>
+        <span>QUÍMICA <small>EXPERIMENTO ESCOLAR</small></span>
+      </a>
+      <div class="topbar-right">
+        <span class="project-tag">PILHA CASEIRA • LED</span>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+      </div>
+    </header>
+
+    <nav class="nav" id="nav" aria-label="Navegação dos slides">
+      <button class="nav-item active" data-go="0">Início</button>
+      <button class="nav-item" data-go="1">Materiais</button>
+      <button class="nav-item" data-go="2">Montagem</button>
+      <button class="nav-item" data-go="3">Como funciona</button>
+      <button class="nav-item" data-go="4">Fotos e vídeo</button>
+      <button class="nav-item" data-go="5">Resultado</button>
+      <button class="nav-item" data-go="6">Conclusão e grupo</button>
+    </nav>
+
+    <main>
+      <!-- SLIDE 1 -->
+      <section class="slide active" data-slide="0">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="dot"></span> TRABALHO DE QUÍMICA</span>
+          <h1>A pilha que<br><span>acende o LED!</span></h1>
+          <p class="lead">
+            Será que materiais simples, como moedas, arruelas e papel com uma mistura
+            de vinagre e sal, conseguem produzir energia elétrica? Vamos descobrir!
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn" data-go="1">Conhecer os materiais <span>↗</span></button>
+            <button class="text-btn" data-go="2">Ver a montagem</button>
+          </div>
+          <div class="hero-note">
+            <span class="note-icon">✳</span>
+            <span>Uma experiência para aprender<br><b>Energia • Química • Eletricidade</b></span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Ilustração de um LED">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="glow"></div>
+          <div class="led-illustration">
+            <div class="led-light"></div><div class="led-cap"></div><div class="led-body"></div>
+            <div class="led-leg leg-one"></div><div class="led-leg leg-two"></div>
+          </div>
+          <span class="floating-label label-top">NOSSO EXPERIMENTO</span>
+          <span class="floating-label label-bottom">ENERGIA ELÉTRICA</span>
+          <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span><span class="spark spark-three">✦</span>
+        </div>
+        <div class="slide-footer"><span>01 / 07</span><span>APRESENTAÇÃO</span></div>
+      </section>
+
+      <!-- SLIDE 2 -->
+      <section class="slide" data-slide="1">
+        <div class="section-heading">
+          <span class="eyebrow">01 — PREPARAÇÃO</span>
+          <h2>O que <span>usamos?</span></h2>
+          <p>Estes foram os materiais apresentados para construir nossa pilha caseira.</p>
+        </div>
+        <div class="materials-grid">
+          <article class="material-card"><span class="material-icon">🪙</span><h3>Moedas de cobre</h3><p>Formam uma das partes metálicas da pilha.</p></article>
+          <article class="material-card"><span class="material-icon">⚙️</span><h3>Arruelas galvanizadas</h3><p>Têm uma camada de zinco, outro metal importante para a pilha.</p></article>
+          <article class="material-card"><span class="material-icon">📄</span><h3>Papel</h3><p>Fica entre as peças metálicas e recebe a solução.</p></article>
+          <article class="material-card"><span class="material-icon">🧪</span><h3>Vinagre</h3><p>Ajuda a formar a solução que permite a movimentação de íons.</p></article>
+          <article class="material-card"><span class="material-icon">🧂</span><h3>Sal</h3><p>Quando dissolvido, ajuda a solução a conduzir cargas.</p></article>
+          <article class="material-card"><span class="material-icon">🔴</span><h3>LED</h3><p>É a pequena lâmpada que acende quando a corrente passa por ela.</p></article>
+        </div>
+        <div class="highlight-note">A lista foi ajustada: retiramos o prato de plástico e o copo de vidro, como você pediu.</div>
+        <div class="slide-footer"><span>02 / 07</span><span>MATERIAIS</span></div>
+      </section>
+
+      <!-- SLIDE 3 -->
+      <section class="slide" data-slide="2">
+        <div class="section-heading">
+          <span class="eyebrow">02 — MONTAGEM</span>
+          <h2>Como <span>montamos?</span></h2>
+          <p>Veja as etapas principais da experiência.</p>
+        </div>
+        <div class="steps-layout">
+          <div class="step-list">
+            <button class="step-button active" data-step="0"><span>01</span><span><b>Preparar o papel</b><small>Umedecer com a solução</small></span><span class="step-arrow">↗</span></button>
+            <button class="step-button" data-step="1"><span>02</span><span><b>Alternar os metais</b><small>Moeda, papel e arruela</small></span><span class="step-arrow">↗</span></button>
+            <button class="step-button" data-step="2"><span>03</span><span><b>Conectar o LED</b><small>Fechar o caminho da corrente</small></span><span class="step-arrow">↗</span></button>
+          </div>
+          <div class="step-detail" id="stepDetail">
+            <div class="detail-number">ETAPA 01</div><div class="detail-icon">💧</div>
+            <h3>Preparar o papel</h3>
+            <p>Preparamos uma mistura de vinagre e sal e usamos essa solução para umedecer os pedaços de papel. O papel fica entre as peças metálicas.</p>
+            <div class="detail-bottom"><span class="detail-status"></span><span>PASSO A PASSO</span></div>
+          </div>
+        </div>
+        <div class="highlight-note">A ideia é montar várias camadas, mantendo os metais separados pelo papel úmido.</div>
+        <div class="slide-footer"><span>03 / 07</span><span>PROCEDIMENTO</span></div>
+      </section>
+
+      <!-- SLIDE 4 -->
+      <section class="slide" data-slide="3">
+        <div class="section-heading">
+          <span class="eyebrow">03 — EXPLICAÇÃO</span>
+          <h2>Mas como isso <span>funciona?</span></h2>
+          <p>Vamos entender a ciência por trás da luz, com palavras simples.</p>
+        </div>
+        <div class="explain-grid">
+          <article class="explain-card"><h3>1. Dois metais diferentes</h3><p>A moeda de cobre e a arruela galvanizada têm metais diferentes. Quando são colocados em contato com a solução, podem acontecer reações químicas.</p></article>
+          <article class="explain-card"><h3>2. A solução</h3><p>O vinagre com sal forma um líquido que ajuda partículas chamadas íons a se movimentarem. Isso ajuda a pilha a funcionar.</p></article>
+          <article class="explain-card"><h3>3. Movimento dos elétrons</h3><p>As reações químicas fazem os elétrons se movimentarem pelo caminho formado pelos metais e pelos fios.</p></article>
+          <article class="explain-card"><h3>4. O LED acende</h3><p>Quando o circuito está fechado e a energia é suficiente, a corrente elétrica passa pelo LED e ele emite luz.</p></article>
+        </div>
+        <div class="highlight-note"><b>Uma comparação:</b> pense na eletricidade como água passando por um caminho. Se o caminho estiver interrompido, ela não consegue completar a volta. O circuito precisa estar fechado.</div>
+        <div class="slide-footer"><span>04 / 07</span><span>A CIÊNCIA</span></div>
+      </section>
+
+      <!-- SLIDE 5 -->
+      <section class="slide" data-slide="4">
+        <div class="section-heading">
+          <span class="eyebrow">04 — REGISTROS</span>
+          <h2>Veja nosso <span>experimento</span></h2>
+          <p>Estas imagens mostram a pilha montada e o LED aceso.</p>
+        </div>
+        <div class="media-grid">
+          <figure class="media-card"><img src="assets/experimento-real.jpeg" alt="Foto da montagem real com moedas e LED vermelho aceso"><figcaption>Registro da nossa montagem durante o experimento.</figcaption></figure>
+          <figure class="media-card"><img src="assets/pilha-led-referencia.png" alt="Imagem ilustrativa de uma pilha feita com moedas, arruelas e LED"><figcaption>Imagem ilustrativa da pilha caseira com o LED aceso.</figcaption></figure>
+          <figure class="media-card"><img src="assets/materiais-slide.png" alt="Slide com o título História das Pilhas e os materiais do experimento"><figcaption>Slide de referência dos materiais. Prato de plástico e copo de vidro foram retirados da lista.</figcaption></figure>
+        </div>
+        <div class="video-card">
+          <h3>Vídeo da experiência</h3>
+          <video controls preload="metadata">
+            <source src="assets/experimento-video.mp4" type="video/mp4">
+            Seu navegador não consegue reproduzir este vídeo.
+          </video>
+          <p>Use o botão de reprodução para assistir ao registro do trabalho.</p>
+        </div>
+        <div class="slide-footer"><span>05 / 07</span><span>FOTOS E VÍDEO</span></div>
+      </section>
+
+      <!-- SLIDE 6 -->
+      <section class="slide" data-slide="5">
+        <div class="section-heading">
+          <span class="eyebrow">05 — RESULTADO</span>
+          <h2>O que <span>observamos?</span></h2>
+          <p>O resultado que conseguimos registrar na experiência.</p>
+        </div>
+        <div class="result-layout">
+          <img class="result-photo" src="assets/experimento-real.jpeg" alt="LED vermelho aceso na montagem real">
+          <div class="result-copy">
+            <span class="pending-label">RESULTADO OBSERVADO</span>
+            <h3>O LED acendeu!</h3>
+            <p>Na foto do experimento, vemos o LED vermelho aceso. Isso mostra que a montagem conseguiu produzir energia elétrica suficiente para fazer a pequena luz funcionar.</p>
+            <p>O LED é um componente que transforma parte da energia elétrica em luz.</p>
+          </div>
+        </div>
+        <div class="highlight-note">Conseguimos observar que uma pilha pode ser construída com materiais simples e que uma reação química pode ajudar a produzir energia elétrica.</div>
+        <div class="slide-footer"><span>06 / 07</span><span>RESULTADO</span></div>
+      </section>
+
+      <!-- SLIDE 7 -->
+      <section class="slide" data-slide="6">
+        <div class="section-heading">
+          <span class="eyebrow">06 — ENCERRAMENTO</span>
+          <h2>O que <span>aprendemos?</span></h2>
+          <p>Uma experiência simples pode ensinar muita coisa!</p>
+        </div>
+        <div class="conclusion-card">
+          <div class="conclusion-mark">“</div>
+          <h3>A química está no nosso dia a dia</h3>
+          <p>Aprendemos que uma pilha transforma energia química em energia elétrica. Com metais diferentes e uma solução que ajuda as cargas a se movimentarem, conseguimos formar um circuito e acender um LED. Assim, vimos na prática como a Química e a Eletricidade estão ligadas.</p>
+          <div class="conclusion-rule"></div>
+          <span>OBSERVAR • TESTAR • APRENDER</span>
+        </div>
+        <div class="team-grid" style="margin-top:24px">
+          <article class="team-card"><span class="avatar">CM</span><div><h3>Caio Miguel</h3><p>Integrante</p></div></article>
+          <article class="team-card"><span class="avatar">SR</span><div><h3>Sarah Rebeca</h3><p>Integrante</p></div></article>
+          <article class="team-card"><span class="avatar">ML</span><div><h3>Maria Luísa</h3><p>Integrante</p></div></article>
+          <article class="team-card"><span class="avatar">MC</span><div><h3>Maria Clara</h3><p>Integrante</p></div></article>
+          <article class="team-card"><span class="avatar">IC</span><div><h3>Isabela Carreira</h3><p>Integrante</p></div></article>
+          <article class="team-card"><span class="avatar">JM</span><div><h3>Júlia Miranda</h3><p>Integrante</p></div></article>
+        </div>
+        <div class="slide-footer"><span>07 / 07</span><span>FIM DA APRESENTAÇÃO</span></div>
+      </section>
+    </main>
+
+    <footer class="controls">
+      <button class="control-btn" id="prevBtn" disabled>← <span>Anterior</span></button>
+      <div class="progress-wrap"><div class="progress-track"><div class="progress-bar" id="progressBar"></div></div><span id="progressText">1 de 7</span></div>
+      <button class="control-btn next" id="nextBtn"><span>Próximo</span> →</button>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
